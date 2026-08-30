@@ -242,4 +242,4 @@ https://farm-fresh-lime.vercel.app/
 
 ### Repository
 
-https://github.com/nanjundachitra100-del/FarmFresh
+https://github.com/karthikkarthi18012008-star/FarmFresh.git
