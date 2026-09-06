@@ -236,9 +236,6 @@ Delivery
 
 Platform connecting farmers, customers, and AI agents through an agent-ready agricultural marketplace.
 
-### Live Application
-
-https://farm-fresh-lime.vercel.app/
 
 ### Repository
 
