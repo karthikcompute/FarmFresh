@@ -239,4 +239,4 @@ Platform connecting farmers, customers, and AI agents through an agent-ready agr
 
 ### Repository
 
-https://github.com/karthikkarthi18012008-star/FarmFresh.git
+https://github.com/karthikcompute/FarmFresh.git
